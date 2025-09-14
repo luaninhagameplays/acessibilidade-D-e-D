@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donnie Darko</title>
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    html {
+      scroll-behavior: smooth; /* Ativa o scroll suave */
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #222;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 16px;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Menu fixo */
+    nav {
+      position: sticky;
+      top: 0;
+      background: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0.7rem;
+      z-index: 1000;
+    }
+
+    nav a, nav button {
+      margin: 0.2rem;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: #444;
+      color: #fff;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    nav a:hover, nav button:hover {
+      background: #666;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      border-bottom: 2px solid #444;
+      padding-bottom: 0.5rem;
+    }
+
+    /* Galeria */
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    /* Formulário */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    input, textarea, button {
+      padding: 0.7rem;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button.enviar {
+      background: #222;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    button.enviar:hover {
+      background: #444;
+    }
+
+    /* Rodapé */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #222;
+      color: #fff;
+      margin-top: 2rem;
+    }
+
+    .social-links {
+      margin-top: 0.5rem;
+    }
+
+    .social-links a {
+      color: #fff;
+      margin: 0 10px;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+
+    .social-links a:hover {
+      color: #1e90ff;
+    }
+
+    /* Acessibilidade: Alto contraste */
+    .alto-contraste {
+      background-color: #000 !important;
+      color: #fff !important;
+    }
+
+    .alto-contraste input,
+    .alto-contraste textarea {
+      background: #111 !important;
+      color: #fff !important;
+      border: 1px solid #fff !important;
+    }
+
+    .alto-contraste button {
+      background: #fff !important;
+      color: #000 !important;
+    }
+
+    .alto-contraste footer {
+      background: #000 !important;
+      color: #fff !important;
+    }
+
+    .alto-contraste .social-links a {
+      color: #fff !important;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Donnie Darko</h1>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contato">Contato</a>
+    <button onclick="alterarFonte(1)">A+</button>
+    <button onclick="alterarFonte(-1)">A-</button>
+    <button onclick="alternarContraste()">Alto Contraste</button>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre o Filme</h2>
+    <p>
+      *Donnie Darko* é um filme de suspense psicológico e ficção científica lançado em 2001,
+      dirigido por Richard Kelly. A trama acompanha Donnie, um jovem problemático que começa
+      a ter visões de um coelho sinistro chamado Frank, que o leva a questionar sua sanidade
+      e o sentido da realidade. O filme aborda temas como viagem no tempo, destino, livre-arbítrio
+      e existencialismo, tornando-se um cult clássico.
+    </p>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria</h2>
+    <div class="galeria">
+      <img src="https://upload.wikimedia.org/wikipedia/en/d/db/Donnie_Darko_poster.jpg" alt="Pôster do filme Donnie Darko">
+      <img src="https://m.media-amazon.com/images/M/MV5BMTk0NzQ2OTQ0NV5BMl5BanBnXkFtZTcwNTQzMTYzMQ@@._V1_.jpg" alt="Cena do filme Donnie Darko">
+      <img src="https://m.media-amazon.com/images/M/MV5BNjE0MWQzOTgtMDhlMi00N2U5LTg0ZDctYjcwMWM1ZTcwY2E5XkEyXkFqcGc@._V1_.jpg" alt="Donnie e Frank">
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+      <button type="submit" class="enviar">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Site desenvolvido por <strong>Seu Nome</strong> | 2025</p>
+    <div class="social-links">
+      <a href="https://instagram.com/seuusuario" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://github.com/seuusuario" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:seuemail@example.com" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    let tamanhoFonte = 16;
+
+    function alterarFonte(valor) {
+      tamanhoFonte += valor;
+      if (tamanhoFonte < 12) tamanhoFonte = 12; // evita fonte muito pequena
+      document.body.style.fontSize = tamanhoFonte + "px";
+    }
+
+    function alternarContraste() {
+      document.body.classList.toggle("alto-contraste");
+    }
+  </script>
+</body>
+</html>
